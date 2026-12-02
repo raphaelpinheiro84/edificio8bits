@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-01 09:34",
+ "gerado_em": "2026-12-02 09:48",
  "totais": {
-  "inscritos": 307,
+  "inscritos": 324,
   "moradores": 21,
-  "fila": 286,
-  "filaComPosicao": 280,
+  "fila": 303,
+  "filaComPosicao": 297,
   "filaSemPosicao": 6,
   "fundadores": 21,
   "apoiadores": 0
@@ -2501,6 +2501,142 @@
    "status": "fila",
    "fundador": false,
    "fila": 280
+  },
+  {
+   "nome": "Paulista",
+   "ig": "pcds132",
+   "profissao": "quase faz tudo de serviços gerais",
+   "status": "fila",
+   "fundador": false,
+   "fila": 283
+  },
+  {
+   "nome": "Luiz Miguel",
+   "ig": "lm.311201",
+   "profissao": "Mecânico do bairro",
+   "status": "fila",
+   "fundador": false,
+   "fila": 284
+  },
+  {
+   "nome": "João",
+   "ig": "joaox_555",
+   "profissao": "Kléber",
+   "status": "fila",
+   "fundador": false,
+   "fila": 285
+  },
+  {
+   "nome": "Mikael",
+   "ig": "mikael_bjj9",
+   "profissao": "policial",
+   "status": "fila",
+   "fundador": false,
+   "fila": 286
+  },
+  {
+   "nome": "Pablo",
+   "ig": "brito.lzwy",
+   "profissao": "Médico",
+   "status": "fila",
+   "fundador": false,
+   "fila": 291
+  },
+  {
+   "nome": "Gustavo",
+   "ig": "gustavo0.sx",
+   "profissao": "dono do mercado",
+   "status": "fila",
+   "fundador": false,
+   "fila": 292
+  },
+  {
+   "nome": "meu",
+   "ig": "dombusco_",
+   "profissao": "APE",
+   "status": "fila",
+   "fundador": false,
+   "fila": 293
+  },
+  {
+   "nome": "Nicollas",
+   "ig": "its_nicollas_ssx7",
+   "profissao": "ex atirador de elite do exército",
+   "status": "fila",
+   "fundador": false,
+   "fila": 296
+  },
+  {
+   "nome": "Guillerme Jean",
+   "ig": "guillerme.jean",
+   "profissao": "Vizinho bêbado",
+   "status": "fila",
+   "fundador": false,
+   "fila": 295
+  },
+  {
+   "nome": "Darlan",
+   "ig": "mnr_darlan20",
+   "profissao": "Desempregado",
+   "status": "fila",
+   "fundador": false,
+   "fila": 294
+  },
+  {
+   "nome": "E0 Dias",
+   "ig": "e0_dias",
+   "profissao": "Cabeleireiro",
+   "status": "fila",
+   "fundador": false,
+   "fila": 290
+  },
+  {
+   "nome": "Joselz",
+   "ig": "_joselz_",
+   "profissao": "Jogador",
+   "status": "fila",
+   "fundador": false,
+   "fila": 288
+  },
+  {
+   "nome": "Luis felipe",
+   "ig": "luisfamenezesrj",
+   "profissao": "Gamer",
+   "status": "fila",
+   "fundador": false,
+   "fila": 287
+  },
+  {
+   "nome": "Gabriel Carvalho",
+   "ig": "g.bielzin011",
+   "profissao": "Jogador",
+   "status": "fila",
+   "fundador": false,
+   "fila": 282
+  },
+  {
+   "nome": "Joca Escosteguy",
+   "ig": "jocaescosteguy",
+   "profissao": "Policial",
+   "status": "fila",
+   "fundador": false,
+   "fila": 281
+  },
+  {
+   "nome": "Du 26k",
+   "ig": "du26k",
+   "profissao": "Desempregado",
+   "status": "fila",
+   "fundador": false,
+   "fila": 289
+  },
+  {
+   "nome": "Hitalo",
+   "ig": "_hitalovieira",
+   "profissao": "Piloto de avião",
+   "status": "fila",
+   "fundador": false,
+   "fila": 297
   }
  ],
  "apoiadores": [],
@@ -2609,6 +2745,15 @@
    "resumo": "O Dr. Valdemar pregou no mural que só concorre quem mora há 10 anos, num prédio de 10 dias. O Danilo derrubou a regra, o André desceu da barraca de faixa de Futuro Síndico, o Rauan avisou o acampamento e o Fael e o Anthony guardaram a urna. O síndico tropeçou na faixa de reeleição, e às 3 da manhã alguém pediu pizza pro 604.",
    "abertura": 301,
    "link": "https://www.instagram.com/reel/DgZ_R5wxJ0y/"
+  },
+  {
+   "n": 10,
+   "titulo": "Meio voto",
+   "data": "02/12/2026",
+   "publicado": true,
+   "resumo": "Na enquete deu Kzin com 43%, André com 29% e o Dr. Valdemar com 28%. Mas o síndico abriu o regimento no \"artigo zero\", fez voto de barraca valer metade e se reelegeu. O Kzin e o André desceram com a enquete na mão, o Danilo garantiu que o artigo nem existe, e o primeiro decreto parou a obra do Bloco C até o ano que vem. A caneta do artigo zero é roxa, igual à luz do 604.",
+   "abertura": 297,
+   "link": "https://www.instagram.com/reel/Dgcll0gyDxQ/"
   }
  ],
  "capitulos": [
