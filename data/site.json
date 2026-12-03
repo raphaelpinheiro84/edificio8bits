@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-12-02 09:48",
+ "gerado_em": "2026-12-03 07:30",
  "totais": {
-  "inscritos": 324,
+  "inscritos": 325,
   "moradores": 21,
-  "fila": 303,
-  "filaComPosicao": 297,
-  "filaSemPosicao": 6,
+  "fila": 304,
+  "filaComPosicao": 299,
+  "filaSemPosicao": 5,
   "fundadores": 21,
   "apoiadores": 0
  },
@@ -1275,11 +1275,12 @@
    "fila": 142
   },
   {
-   "nome": "E",
+   "nome": "Ariel Pacheco",
    "ig": "nevesarielpacheco",
-   "profissao": "eu",
+   "profissao": "Sanfoneiro",
    "status": "fila",
-   "fundador": false
+   "fundador": false,
+   "fila": 298
   },
   {
    "nome": "Anthony",
@@ -2637,6 +2638,14 @@
    "status": "fila",
    "fundador": false,
    "fila": 297
+  },
+  {
+   "nome": "Gabriel",
+   "ig": "bk_bielzera",
+   "profissao": "General do exército",
+   "status": "fila",
+   "fundador": false,
+   "fila": 299
   }
  ],
  "apoiadores": [],
@@ -2754,6 +2763,15 @@
    "resumo": "Na enquete deu Kzin com 43%, André com 29% e o Dr. Valdemar com 28%. Mas o síndico abriu o regimento no \"artigo zero\", fez voto de barraca valer metade e se reelegeu. O Kzin e o André desceram com a enquete na mão, o Danilo garantiu que o artigo nem existe, e o primeiro decreto parou a obra do Bloco C até o ano que vem. A caneta do artigo zero é roxa, igual à luz do 604.",
    "abertura": 297,
    "link": "https://www.instagram.com/reel/Dgcll0gyDxQ/"
+  },
+  {
+   "n": 11,
+   "titulo": "Artigo zero não existe",
+   "data": "03/12/2026",
+   "publicado": true,
+   "resumo": "O Danilo abriu o regimento original: o artigo zero era uma folha colada com fita. Sem meio voto, o Kzin virou síndico e o André foi o primeiro a cumprimentar; o Dr. Valdemar voltou pro 101. A obra do Bloco C voltou: a Letícia liberou o canteiro, a Emy acendeu o fogão dos operários e o Ariel puxou a sanfona. Pista: a fita era roxa, e o Davi apontou o equipamento da NASA pro 604.",
+   "abertura": 320,
+   "link": ""
   }
  ],
  "capitulos": [
