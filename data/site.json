@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-05 12:10",
+ "gerado_em": "2026-12-05 18:34",
  "totais": {
-  "inscritos": 330,
-  "moradores": 21,
-  "fila": 309,
-  "filaComPosicao": 304,
+  "inscritos": 331,
+  "moradores": 198,
+  "fila": 133,
+  "filaComPosicao": 128,
   "filaSemPosicao": 5,
   "fundadores": 21,
   "apoiadores": 0
@@ -224,513 +224,641 @@
    "nome": "André",
    "ig": "negobomba",
    "profissao": "Futuro Síndico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 6
+   "_ordem": 23,
+   "bloco": "B",
+   "apto": 202
   },
   {
    "nome": "Yuri",
    "ig": "yurinyzx",
    "profissao": "Fofoqueiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 7
+   "_ordem": 24,
+   "bloco": "B",
+   "apto": 203
   },
   {
    "nome": "Letícia",
    "ig": "lethdu",
    "profissao": "Bióloga",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 9
+   "_ordem": 25,
+   "bloco": "B",
+   "apto": 301
   },
   {
    "nome": "Alex",
    "ig": "al3x_2102",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 11
+   "_ordem": 26,
+   "bloco": "B",
+   "apto": 303
   },
   {
    "nome": "Walace",
    "ig": "wala_007_",
    "profissao": "Engenheiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 12
+   "_ordem": 27,
+   "bloco": "B",
+   "apto": 304
   },
   {
    "nome": "Eduardo",
    "ig": "elvis.e.d",
    "profissao": "Suporte de TI",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 13
+   "_ordem": 28,
+   "bloco": "B",
+   "apto": 401
   },
   {
    "nome": "Breno",
    "ig": "santana0689",
    "profissao": "Segurança",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 14
+   "_ordem": 29,
+   "bloco": "B",
+   "apto": 402
   },
   {
    "nome": "Nicolas",
    "ig": "nicky_developer",
    "profissao": "Monitor",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 15
+   "_ordem": 30,
+   "bloco": "B",
+   "apto": 403
   },
   {
    "nome": "Eduardo",
    "ig": "edu_sillva7",
    "profissao": "Operador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 16
+   "_ordem": 31,
+   "bloco": "B",
+   "apto": 404
   },
   {
    "nome": "Marcio",
    "ig": "macinhio_pb",
    "profissao": "Fabricante de iogurte",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 17
+   "_ordem": 32,
+   "bloco": "B",
+   "apto": 501
   },
   {
    "nome": "Augusto",
    "ig": "augu.x.to",
    "profissao": "Eletrônico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 18
+   "_ordem": 33,
+   "bloco": "B",
+   "apto": 502
   },
   {
    "nome": "Alisson",
    "ig": "alisson_vitor.23",
    "profissao": "Pizzaiolo",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 19
+   "_ordem": 34,
+   "bloco": "B",
+   "apto": 503
   },
   {
    "nome": "Ricardo",
    "ig": "rc_ricardo_20yj",
    "profissao": "Mecânico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 22
+   "_ordem": 35,
+   "bloco": "B",
+   "apto": 602
   },
   {
    "nome": "Esmeralda",
    "ig": "esmeraldblack",
    "profissao": "Dona de casa",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 21
+   "_ordem": 36,
+   "bloco": "B",
+   "apto": 601
   },
   {
    "nome": "Samuel Artom",
    "ig": "samuel.artom",
    "profissao": "Pai é o chefe",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 20
+   "_ordem": 37,
+   "bloco": "B",
+   "apto": 504
   },
   {
    "nome": "Benko",
    "ig": "____2k26bnk",
    "profissao": "Analista de sistemas",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 10
+   "_ordem": 38,
+   "bloco": "B",
+   "apto": 302
   },
   {
    "nome": "Fael 2k",
    "ig": "_fael_2k",
    "profissao": "Policial",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 8
+   "_ordem": 39,
+   "bloco": "B",
+   "apto": 204
   },
   {
    "nome": "Nicolas Ramos",
    "ig": "ramos_nicolas_777",
    "profissao": "Psicanalista",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 5
+   "_ordem": 40,
+   "bloco": "B",
+   "apto": 201
   },
   {
    "nome": "Olinto",
    "ig": "ghost_79_se",
    "profissao": "Técnico CFTV",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 4
+   "_ordem": 41,
+   "bloco": "B",
+   "apto": 104
   },
   {
    "nome": "Vitor",
    "ig": "46.rn__",
    "profissao": "Eletricista",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 3
+   "_ordem": 42,
+   "bloco": "B",
+   "apto": 103
   },
   {
    "nome": "João",
    "ig": "joaorsosanto",
    "profissao": "Analista de Suporte",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 2
+   "_ordem": 43,
+   "bloco": "B",
+   "apto": 102
   },
   {
    "nome": "Kai dos Ventiladores",
    "ig": "kia_dos_ventiladores",
    "profissao": "Manutenção de Ventilador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 1
+   "_ordem": 44,
+   "bloco": "B",
+   "apto": 101
   },
   {
    "nome": "Jhon",
    "ig": "jhonsx39",
    "profissao": "Médico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 23
+   "_ordem": 45,
+   "bloco": "B",
+   "apto": 603
   },
   {
    "nome": "Lucas",
    "ig": "_souz24",
    "profissao": "Mecânico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 24
+   "_ordem": 46,
+   "bloco": "B",
+   "apto": 604
   },
   {
    "nome": "Joao",
    "ig": "kuskoski_ofc",
    "profissao": "Produtor de leite",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 25
+   "_ordem": 47,
+   "bloco": "B",
+   "apto": 701
   },
   {
    "nome": "Thalles",
    "ig": "arinethalles",
    "profissao": "DJ",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 26
+   "_ordem": 48,
+   "bloco": "B",
+   "apto": 702
   },
   {
    "nome": "Caroline",
    "ig": "poxa_india0",
    "profissao": "Cabeleireira",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 27
+   "_ordem": 49,
+   "bloco": "B",
+   "apto": 703
   },
   {
    "nome": "Douglas",
    "ig": "douglaszuber8",
    "profissao": "Estudante",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 28
+   "_ordem": 50,
+   "bloco": "B",
+   "apto": 801
   },
   {
    "nome": "Guilherme",
    "ig": "gui_fr0w0",
    "profissao": "Jogador de futebol",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 29
+   "_ordem": 51,
+   "bloco": "B",
+   "apto": 802
   },
   {
    "nome": "Wgk Rz",
    "ig": "wgk.rz_",
    "profissao": "Pedreiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 30
+   "_ordem": 52,
+   "bloco": "B",
+   "apto": 803
   },
   {
    "nome": "Manoel",
    "ig": "manoel.gt3",
    "profissao": "Piloto de f1",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 31
+   "_ordem": 53,
+   "bloco": "B",
+   "apto": 804
   },
   {
    "nome": "Murilo",
    "ig": "mirilo_m",
    "profissao": "Empreendedor",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 32
+   "_ordem": 54,
+   "bloco": "B",
+   "apto": 901
   },
   {
    "nome": "Artur",
    "ig": "oborges_26",
    "profissao": "Cientista da computação",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 33
+   "_ordem": 55,
+   "bloco": "B",
+   "apto": 902
   },
   {
    "nome": "Tchu Miranda",
    "ig": "tchu.miranda",
    "profissao": "Caminhoneiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 34
+   "_ordem": 56,
+   "bloco": "B",
+   "apto": 903
   },
   {
    "nome": "Kauan",
    "ig": "kauan_zin_nt",
    "profissao": "Professor de artes",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 35
+   "_ordem": 57,
+   "bloco": "B",
+   "apto": 904
   },
   {
    "nome": "Manoel",
    "ig": "xx.siqueira.wx",
    "profissao": "Trabalho no agro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 36
+   "_ordem": 58,
+   "bloco": "B",
+   "apto": 1001
   },
   {
    "nome": "Kennedy",
    "ig": "ofc_kennedy_c.r",
    "profissao": "Bombeiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 38
+   "_ordem": 59,
+   "bloco": "B",
+   "apto": 1003
   },
   {
    "nome": "Hiago",
    "ig": "hiagomonteir0",
    "profissao": "Vendedor",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 40
+   "_ordem": 60,
+   "bloco": "B",
+   "apto": 1101
   },
   {
    "nome": "Mateus",
    "ig": "mate.ussantos80",
    "profissao": "Acougueiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 41
+   "_ordem": 61,
+   "bloco": "B",
+   "apto": 1102
   },
   {
    "nome": "Nathan",
    "ig": "nathanferreiraa._",
    "profissao": "Mecânico de motos",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 42
+   "_ordem": 62,
+   "bloco": "B",
+   "apto": 1103
   },
   {
    "nome": "Daniel",
    "ig": "_nielcoutinho",
    "profissao": "Delegado de polícia",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 43
+   "_ordem": 63,
+   "bloco": "B",
+   "apto": 1104
   },
   {
    "nome": "Antonio",
    "ig": "antonioclsjunior_",
    "profissao": "Piloto de aviao",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 45
+   "_ordem": 64,
+   "bloco": "B",
+   "apto": 1202
   },
   {
    "nome": "Dino Martins",
    "ig": "dino_serralheiro_martins",
    "profissao": "Militar português",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 47
+   "_ordem": 65,
+   "bloco": "B",
+   "apto": 1204
   },
   {
    "nome": "Samuel",
    "ig": "5amuca2406",
    "profissao": "Voador de parapente",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 49
+   "_ordem": 66,
+   "bloco": "B",
+   "apto": 1302
   },
   {
    "nome": "Matheus",
    "ig": "matheusrolo27",
    "profissao": "Bombeiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 50
+   "_ordem": 67,
+   "bloco": "B",
+   "apto": 1303
   },
   {
    "nome": "Alan",
    "ig": "alan.reis.01",
    "profissao": "Mecânico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 52
+   "_ordem": 68,
+   "bloco": "B",
+   "apto": 1401
   },
   {
    "nome": "Hariel",
    "ig": "hariex._",
    "profissao": "Pescador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 53
+   "_ordem": 69,
+   "bloco": "B",
+   "apto": 1402
   },
   {
    "nome": "Miguel",
    "ig": "miguelbagetoferreira",
    "profissao": "Estudante",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 54
+   "_ordem": 70,
+   "bloco": "B",
+   "apto": 1403
   },
   {
    "nome": "Trindade",
    "ig": "trindade2012102",
    "profissao": "Rockeiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 56
+   "_ordem": 71,
+   "bloco": "B",
+   "apto": 1501
   },
   {
    "nome": "041 Emiiy",
    "ig": "041_emiiy",
    "profissao": "Advogada",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 59
+   "_ordem": 72,
+   "bloco": "B",
+   "apto": 1504
   },
   {
    "nome": "Eduuhx",
    "ig": "eduuhx7_rlk",
    "profissao": "Mecânico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 60
+   "_ordem": 73,
+   "bloco": "C",
+   "apto": 101
   },
   {
    "nome": "Adri",
    "ig": "adriel.calistro",
    "profissao": "Bicicleteiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 61
+   "_ordem": 74,
+   "bloco": "C",
+   "apto": 102
   },
   {
    "nome": "Pedro",
    "ig": "pedro_dias_p9",
    "profissao": "Policial",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 62
+   "_ordem": 75,
+   "bloco": "C",
+   "apto": 103
   },
   {
    "nome": "Daniel",
    "ig": "danielsantos_3973",
    "profissao": "Borracheiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 63
+   "_ordem": 76,
+   "bloco": "C",
+   "apto": 104
   },
   {
    "nome": "Davi",
    "ig": "davi_goleiro_gk_01",
    "profissao": "Empresario",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 64
+   "_ordem": 77,
+   "bloco": "C",
+   "apto": 105
   },
   {
    "nome": "Matheus",
    "ig": "matheus393535",
    "profissao": "Mexer com Água",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 65
+   "_ordem": 78,
+   "bloco": "C",
+   "apto": 106
   },
   {
    "nome": "Matheus",
    "ig": "mt16052015",
    "profissao": "Pedreiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 69
+   "_ordem": 79,
+   "bloco": "C",
+   "apto": 204
   },
   {
    "nome": "Yasmin",
    "ig": "alves_yasmincristina",
    "profissao": "Bióloga Marinha",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 70
+   "_ordem": 80,
+   "bloco": "C",
+   "apto": 205
   },
   {
    "nome": "Ryan",
    "ig": "ryan002271",
    "profissao": "Policial",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 71
+   "_ordem": 81,
+   "bloco": "C",
+   "apto": 206
   },
   {
    "nome": "Emy R15",
    "ig": "emy_r15_",
    "profissao": "Desempregada",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 72
+   "_ordem": 82,
+   "bloco": "C",
+   "apto": 301
   },
   {
    "nome": "Gabriel",
    "ig": "obielzord",
    "profissao": "Jogador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 74
+   "_ordem": 83,
+   "bloco": "C",
+   "apto": 303
   },
   {
    "nome": "Vinicius",
    "ig": "vinicius_unicx_",
    "profissao": "Encanador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 77
+   "_ordem": 84,
+   "bloco": "C",
+   "apto": 306
   },
   {
    "nome": "Anny",
    "ig": "secretsx._aninha",
    "profissao": "Dentista",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 78
+   "_ordem": 85,
+   "bloco": "C",
+   "apto": 401
   },
   {
    "nome": "Nicolas",
    "ig": "novacknicolaslopes",
    "profissao": "Estudante",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 80
+   "_ordem": 86,
+   "bloco": "C",
+   "apto": 403
   },
   {
    "nome": "Miguel Gabrielapa",
@@ -743,33 +871,41 @@
    "nome": "Lucas",
    "ig": "lucashortaaa",
    "profissao": "Físico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 82
+   "_ordem": 88,
+   "bloco": "C",
+   "apto": 405
   },
   {
    "nome": "Enzo",
    "ig": "enzovargas2026",
    "profissao": "Bombeiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 83
+   "_ordem": 89,
+   "bloco": "C",
+   "apto": 406
   },
   {
    "nome": "Mine Sarah",
    "ig": "mine._.sarah",
    "profissao": "Estudante",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 86
+   "_ordem": 90,
+   "bloco": "C",
+   "apto": 503
   },
   {
    "nome": "Lizy37135",
    "ig": "lizy37135",
    "profissao": "Veterinária",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 87
+   "_ordem": 91,
+   "bloco": "C",
+   "apto": 504
   },
   {
    "nome": "Euuuu",
@@ -782,497 +918,621 @@
    "nome": "Heitor",
    "ig": "heitorsoares476",
    "profissao": "Lutador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 91
+   "_ordem": 93,
+   "bloco": "C",
+   "apto": 602
   },
   {
    "nome": "Vitor",
    "ig": "vitor699576",
    "profissao": "Pedreiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 95
+   "_ordem": 94,
+   "bloco": "C",
+   "apto": 606
   },
   {
    "nome": "Iasmim",
    "ig": "iaszxn_",
    "profissao": "Médica",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 96
+   "_ordem": 95,
+   "bloco": "C",
+   "apto": 701
   },
   {
    "nome": "Heloysa",
    "ig": "helo_martins12l",
    "profissao": "Médica",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 98
+   "_ordem": 96,
+   "bloco": "C",
+   "apto": 703
   },
   {
    "nome": "Abraão",
    "ig": "santana_paz_088",
    "profissao": "Cozinheiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 99
+   "_ordem": 97,
+   "bloco": "C",
+   "apto": 704
   },
   {
    "nome": "Gazola Edits",
    "ig": "gazola_edits",
    "profissao": "Caminhoneiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 100
+   "_ordem": 98,
+   "bloco": "C",
+   "apto": 705
   },
   {
    "nome": "Allef",
    "ig": "_alf.snts",
    "profissao": "Policial da BOPE",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 101
+   "_ordem": 99,
+   "bloco": "C",
+   "apto": 706
   },
   {
    "nome": "Pedro",
    "ig": "granemann.pedro",
    "profissao": "Jogador de futebol",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 102
+   "_ordem": 100,
+   "bloco": "C",
+   "apto": 801
   },
   {
    "nome": "Tiago",
    "ig": "tiagocardos27",
    "profissao": "Eletrecista",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 103
+   "_ordem": 101,
+   "bloco": "C",
+   "apto": 802
   },
   {
    "nome": "Lucas",
    "ig": "eo_luquinhahs0",
    "profissao": "Policial",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 104
+   "_ordem": 102,
+   "bloco": "C",
+   "apto": 803
   },
   {
    "nome": "Willam",
    "ig": "london_2606",
    "profissao": "Padre",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 106
+   "_ordem": 103,
+   "bloco": "C",
+   "apto": 805
   },
   {
    "nome": "Maria Roberta",
    "ig": "jesusxs.mah",
    "profissao": "Psicóloga",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 108
+   "_ordem": 104,
+   "bloco": "C",
+   "apto": 901
   },
   {
    "nome": "Edivan",
    "ig": "edivansebastian7",
    "profissao": "Policial",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 109
+   "_ordem": 105,
+   "bloco": "C",
+   "apto": 902
   },
   {
    "nome": "Muniz",
    "ig": "x.munizx",
    "profissao": "Vendedor de alegria",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 110
+   "_ordem": 106,
+   "bloco": "C",
+   "apto": 903
   },
   {
    "nome": "Natália",
    "ig": "nathymontteiroo",
    "profissao": "Vendedora",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 111
+   "_ordem": 107,
+   "bloco": "C",
+   "apto": 904
   },
   {
    "nome": "Angelyca",
    "ig": "_.siilvasxz._",
    "profissao": "Enfermeira",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 112
+   "_ordem": 108,
+   "bloco": "C",
+   "apto": 905
   },
   {
    "nome": "Karol",
    "ig": "diaskarolzin",
    "profissao": "Policial",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 113
+   "_ordem": 109,
+   "bloco": "C",
+   "apto": 906
   },
   {
    "nome": "Fabricio",
    "ig": "f.santxz466",
    "profissao": "Policial",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 114
+   "_ordem": 110,
+   "bloco": "C",
+   "apto": 1002
   },
   {
    "nome": "João",
    "ig": "joaolukinhas_carvalho",
    "profissao": "Padre",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 115
+   "_ordem": 111,
+   "bloco": "C",
+   "apto": 1003
   },
   {
    "nome": "Deny",
    "ig": "deny_minussi00",
    "profissao": "Pedreiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 116
+   "_ordem": 112,
+   "bloco": "C",
+   "apto": 1004
   },
   {
    "nome": "Marcela",
    "ig": "ticianomarcela",
    "profissao": "Gestora de Projetos Digitais",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 117
+   "_ordem": 113,
+   "bloco": "C",
+   "apto": 1005
   },
   {
    "nome": "Tina",
    "ig": "valen46592",
    "profissao": "Dubladora",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 118
+   "_ordem": 114,
+   "bloco": "C",
+   "apto": 1006
   },
   {
    "nome": "Vitoria Emanuelly",
    "ig": "vitoriaemanuelly3456",
    "profissao": "Freira",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 119
+   "_ordem": 115,
+   "bloco": "C",
+   "apto": 1101
   },
   {
    "nome": "Tauane",
    "ig": "tauanedejesusbatista7",
    "profissao": "Parteira",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 122
+   "_ordem": 116,
+   "bloco": "C",
+   "apto": 1104
   },
   {
    "nome": "Maria Yumis",
    "ig": "maria_yumis",
    "profissao": "Desempregada",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 124
+   "_ordem": 117,
+   "bloco": "C",
+   "apto": 1106
   },
   {
    "nome": "Atos",
    "ig": "cafsxc",
    "profissao": "Cirurgião",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 123
+   "_ordem": 118,
+   "bloco": "C",
+   "apto": 1105
   },
   {
    "nome": "Brayan",
    "ig": "brn_06779",
    "profissao": "Advogado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 121
+   "_ordem": 119,
+   "bloco": "C",
+   "apto": 1103
   },
   {
    "nome": "Davizinho",
    "ig": "davizinho.4600",
    "profissao": "Eletricista",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 120
+   "_ordem": 120,
+   "bloco": "C",
+   "apto": 1102
   },
   {
    "nome": "Gabriel",
    "ig": "gabizin_berti",
    "profissao": "Militar",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 107
+   "_ordem": 121,
+   "bloco": "C",
+   "apto": 806
   },
   {
    "nome": "Natan",
    "ig": "natan2212015",
    "profissao": "Bombeiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 105
+   "_ordem": 122,
+   "bloco": "C",
+   "apto": 804
   },
   {
    "nome": "Heitor",
    "ig": "heitor_cianfa",
    "profissao": "Programador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 97
+   "_ordem": 123,
+   "bloco": "C",
+   "apto": 702
   },
   {
    "nome": "Leonardo",
    "ig": "rlk_leozin___",
    "profissao": "Jogador de futebol",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 93
+   "_ordem": 124,
+   "bloco": "C",
+   "apto": 604
   },
   {
    "nome": "Santos Ruan",
    "ig": "s4ntoss_ruann",
    "profissao": "Empresário",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 92
+   "_ordem": 125,
+   "bloco": "C",
+   "apto": 603
   },
   {
    "nome": "Ana Victória",
    "ig": "euana._.vihh",
    "profissao": "Jogadora de stardew valley",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 90
+   "_ordem": 126,
+   "bloco": "C",
+   "apto": 601
   },
   {
    "nome": "Kyara",
    "ig": "ky268013",
    "profissao": "Estudante",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 89
+   "_ordem": 127,
+   "bloco": "C",
+   "apto": 506
   },
   {
    "nome": "Yalk",
    "ig": "yalk_abraao",
    "profissao": "Lutador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 88
+   "_ordem": 128,
+   "bloco": "C",
+   "apto": 505
   },
   {
    "nome": "Joao",
    "ig": "_joaoxz10_",
    "profissao": "Jogador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 85
+   "_ordem": 129,
+   "bloco": "C",
+   "apto": 502
   },
   {
    "nome": "Augustinho",
    "ig": "agustinho402",
    "profissao": "Taxista",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 84
+   "_ordem": 130,
+   "bloco": "C",
+   "apto": 501
   },
   {
    "nome": "Pedro",
    "ig": "pdrx_show.08",
    "profissao": "Jogador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 81
+   "_ordem": 131,
+   "bloco": "C",
+   "apto": 404
   },
   {
    "nome": "Ane",
    "ig": "ane31240",
    "profissao": "Cafetina",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 76
+   "_ordem": 132,
+   "bloco": "C",
+   "apto": 305
   },
   {
    "nome": "Gabriel",
    "ig": "gabribr_f3x",
    "profissao": "Ditador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 75
+   "_ordem": 133,
+   "bloco": "C",
+   "apto": 304
   },
   {
    "nome": "Laura",
    "ig": "laura.terribile07",
    "profissao": "Professora",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 73
+   "_ordem": 134,
+   "bloco": "C",
+   "apto": 302
   },
   {
    "nome": "Miguel",
    "ig": "miguellrm._",
    "profissao": "Piloto",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 67
+   "_ordem": 135,
+   "bloco": "C",
+   "apto": 202
   },
   {
    "nome": "Matheus",
    "ig": "matheusmoraisdonascimento",
    "profissao": "Operador de máquina",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 66
+   "_ordem": 136,
+   "bloco": "C",
+   "apto": 201
   },
   {
    "nome": "Fabricio",
    "ig": "fabricioeduardo77",
    "profissao": "Construtor",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 58
+   "_ordem": 137,
+   "bloco": "B",
+   "apto": 1503
   },
   {
    "nome": "Rflu",
    "ig": "rflu.an1",
    "profissao": "Empresário",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 57
+   "_ordem": 138,
+   "bloco": "B",
+   "apto": 1502
   },
   {
    "nome": "Paulo Henrique",
    "ig": "phdesenho",
    "profissao": "Designer de Interiores",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 55
+   "_ordem": 139,
+   "bloco": "B",
+   "apto": 1404
   },
   {
    "nome": "Marcelinho",
    "ig": "marcelinho_velozo",
    "profissao": "Estudante",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 51
+   "_ordem": 140,
+   "bloco": "B",
+   "apto": 1304
   },
   {
    "nome": "Mdg Dudu",
    "ig": "mdg_dudu36",
    "profissao": "Jogador de free fire",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 48
+   "_ordem": 141,
+   "bloco": "B",
+   "apto": 1301
   },
   {
    "nome": "Laurien",
    "ig": "laurienmy_212",
    "profissao": "Advogada criminalista",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 44
+   "_ordem": 142,
+   "bloco": "B",
+   "apto": 1201
   },
   {
    "nome": "Wallace",
    "ig": "_rodrigues.sz7",
    "profissao": "Jogador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 39
+   "_ordem": 143,
+   "bloco": "B",
+   "apto": 1004
   },
   {
    "nome": "Kauã",
    "ig": "kaua_.mathxz",
    "profissao": "Jogador de futebol",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 37
+   "_ordem": 144,
+   "bloco": "B",
+   "apto": 1002
   },
   {
    "nome": "Bernardo",
    "ig": "bernardo67347",
    "profissao": "Grafiteiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 127
+   "_ordem": 145,
+   "bloco": "C",
+   "apto": 1203
   },
   {
    "nome": "Davi Lucas",
    "ig": "davisilverio0604",
    "profissao": "Caminhoneiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 128
+   "_ordem": 146,
+   "bloco": "C",
+   "apto": 1204
   },
   {
    "nome": "Rafael",
    "ig": "raffwz_777",
    "profissao": "Jogador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 131
+   "_ordem": 147,
+   "bloco": "C",
+   "apto": 1301
   },
   {
    "nome": "Thaison",
    "ig": "thaisin_199",
    "profissao": "Medico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 133
+   "_ordem": 148,
+   "bloco": "C",
+   "apto": 1303
   },
   {
    "nome": "Pietro",
    "ig": "ea_pietro_00",
    "profissao": "Jogador de futebol",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 134
+   "_ordem": 149,
+   "bloco": "C",
+   "apto": 1304
   },
   {
    "nome": "Agatha",
    "ig": "thay_xvvx",
    "profissao": "Dona do prédio",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 135
+   "_ordem": 150,
+   "bloco": "C",
+   "apto": 1305
   },
   {
    "nome": "Maria Luiza",
    "ig": "malu.201520",
    "profissao": "Professora",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 136
+   "_ordem": 151,
+   "bloco": "C",
+   "apto": 1306
   },
   {
    "nome": "Marcos",
    "ig": "marquimplay",
    "profissao": "Bonbeiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 139
+   "_ordem": 152,
+   "bloco": "C",
+   "apto": 1403
   },
   {
    "nome": "Rauan",
    "ig": "rauandlg_12",
    "profissao": "Atleta",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 141
+   "_ordem": 153,
+   "bloco": "C",
+   "apto": 1405
   },
   {
    "nome": "Ismael Almeida",
    "ig": "ismaelalmeidavictor",
    "profissao": "Mecânico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 142
+   "_ordem": 154,
+   "bloco": "C",
+   "apto": 1406
   },
   {
    "nome": "Ariel Pacheco",
@@ -1280,143 +1540,177 @@
    "profissao": "Sanfoneiro",
    "status": "fila",
    "fundador": false,
-   "fila": 299
+   "fila": 122
   },
   {
    "nome": "Anthony",
    "ig": "eo.anthony9",
    "profissao": "Policial",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 145
+   "_ordem": 156,
+   "bloco": "C",
+   "apto": 1503
   },
   {
    "nome": "Luah",
    "ig": "luah.xz_",
    "profissao": "Médica",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 146
+   "_ordem": 157,
+   "bloco": "C",
+   "apto": 1504
   },
   {
    "nome": "Mellane",
    "ig": "mellane_lemos",
    "profissao": "Padeira",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 148
+   "_ordem": 158,
+   "bloco": "C",
+   "apto": 1506
   },
   {
    "nome": "Sarah",
    "ig": "s_napolitano10",
    "profissao": "Medica",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 151
+   "_ordem": 159,
+   "bloco": "C",
+   "apto": 1603
   },
   {
    "nome": "Maldozso 777",
    "ig": "maldozso777",
    "profissao": "Jogador Famoso",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 152
+   "_ordem": 160,
+   "bloco": "C",
+   "apto": 1604
   },
   {
    "nome": "Rafael",
    "ig": "rafaelaugusto_01",
    "profissao": "Bombeiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 155
+   "_ordem": 161,
+   "bloco": "C",
+   "apto": 1701
   },
   {
    "nome": "Marcelo",
    "ig": "marcelim_2017",
    "profissao": "Poliisia",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 156
+   "_ordem": 162,
+   "bloco": "C",
+   "apto": 1702
   },
   {
    "nome": "031 Biel",
    "ig": "031_biel_01",
    "profissao": "Médico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 157
+   "_ordem": 163,
+   "bloco": "C",
+   "apto": 1703
   },
   {
    "nome": "Hellen",
    "ig": "hellenzita_000333",
    "profissao": "Artesã",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 159
+   "_ordem": 164,
+   "bloco": "C",
+   "apto": 1705
   },
   {
    "nome": "Caio",
    "ig": "caioj_unioroliveiradossantos",
    "profissao": "Polícia",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 160
+   "_ordem": 165,
+   "bloco": "C",
+   "apto": 1706
   },
   {
    "nome": "Leonardo",
    "ig": "leleko_244",
    "profissao": "Ator",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 164
+   "_ordem": 166,
+   "bloco": "C",
+   "apto": 1804
   },
   {
    "nome": "Thalia",
    "ig": "gab67848",
    "profissao": "Advogada",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 166
+   "_ordem": 167,
+   "bloco": "C",
+   "apto": 1806
   },
   {
    "nome": "Enzo",
    "ig": "enzo.santana.mts",
    "profissao": "Jogador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 168
+   "_ordem": 168,
+   "bloco": "C",
+   "apto": 1902
   },
   {
    "nome": "Bruno",
    "ig": "brun03046",
    "profissao": "Músico",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 170
+   "_ordem": 169,
+   "bloco": "C",
+   "apto": 1904
   },
   {
    "nome": "Arthur",
    "ig": "arthurhenrique_santoss",
    "profissao": "Taekwondista",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 171
+   "_ordem": 170,
+   "bloco": "C",
+   "apto": 1905
   },
   {
    "nome": "Hadassa",
    "ig": "hadassacristina_09",
    "profissao": "Juíza",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 174
+   "_ordem": 171,
+   "bloco": "C",
+   "apto": 2002
   },
   {
    "nome": "Pedro",
    "ig": "pvd_pedro7778",
    "profissao": "Fazendeiro",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 175
+   "_ordem": 172,
+   "bloco": "C",
+   "apto": 2003
   },
   {
    "nome": "Narrylla",
@@ -1424,7 +1718,7 @@
    "profissao": "Perita criminal",
    "status": "fila",
    "fundador": false,
-   "fila": 178
+   "fila": 1
   },
   {
    "nome": "Izadora",
@@ -1432,7 +1726,7 @@
    "profissao": "Biologa",
    "status": "fila",
    "fundador": false,
-   "fila": 182
+   "fila": 5
   },
   {
    "nome": "Rafael",
@@ -1440,7 +1734,7 @@
    "profissao": "Mecânico",
    "status": "fila",
    "fundador": false,
-   "fila": 185
+   "fila": 8
   },
   {
    "nome": "Ryan",
@@ -1448,7 +1742,7 @@
    "profissao": "Biólogo de répteis",
    "status": "fila",
    "fundador": false,
-   "fila": 186
+   "fila": 9
   },
   {
    "nome": "Henrique",
@@ -1456,7 +1750,7 @@
    "profissao": "Veterinario",
    "status": "fila",
    "fundador": false,
-   "fila": 191
+   "fila": 14
   },
   {
    "nome": "Victor",
@@ -1464,7 +1758,7 @@
    "profissao": "Engenheiro",
    "status": "fila",
    "fundador": false,
-   "fila": 192
+   "fila": 15
   },
   {
    "nome": "Eu",
@@ -1479,7 +1773,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 198
+   "fila": 21
   },
   {
    "nome": "Renan",
@@ -1487,7 +1781,7 @@
    "profissao": "Professor",
    "status": "fila",
    "fundador": false,
-   "fila": 201
+   "fila": 24
   },
   {
    "nome": "Vitor",
@@ -1495,7 +1789,7 @@
    "profissao": "Engenheiro",
    "status": "fila",
    "fundador": false,
-   "fila": 202
+   "fila": 25
   },
   {
    "nome": "Linaeten",
@@ -1503,7 +1797,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 203
+   "fila": 26
   },
   {
    "nome": "Jack",
@@ -1511,7 +1805,7 @@
    "profissao": "Pm",
    "status": "fila",
    "fundador": false,
-   "fila": 204
+   "fila": 27
   },
   {
    "nome": "Davi",
@@ -1519,7 +1813,7 @@
    "profissao": "Jardineiro",
    "status": "fila",
    "fundador": false,
-   "fila": 205
+   "fila": 28
   },
   {
    "nome": "Bernardo",
@@ -1527,7 +1821,7 @@
    "profissao": "Arquiteto",
    "status": "fila",
    "fundador": false,
-   "fila": 207
+   "fila": 30
   },
   {
    "nome": "Nathally",
@@ -1535,7 +1829,7 @@
    "profissao": "Lutadora",
    "status": "fila",
    "fundador": false,
-   "fila": 208
+   "fila": 31
   },
   {
    "nome": "Manu",
@@ -1543,7 +1837,7 @@
    "profissao": "Advogada",
    "status": "fila",
    "fundador": false,
-   "fila": 210
+   "fila": 33
   },
   {
    "nome": "Brayan",
@@ -1551,7 +1845,7 @@
    "profissao": "Segurança",
    "status": "fila",
    "fundador": false,
-   "fila": 215
+   "fila": 38
   },
   {
    "nome": "Arthur Martini",
@@ -1559,7 +1853,7 @@
    "profissao": "Mecânico",
    "status": "fila",
    "fundador": false,
-   "fila": 216
+   "fila": 39
   },
   {
    "nome": "Junior",
@@ -1567,7 +1861,7 @@
    "profissao": "Engenheiro",
    "status": "fila",
    "fundador": false,
-   "fila": 217
+   "fila": 40
   },
   {
    "nome": "Samuel",
@@ -1575,7 +1869,7 @@
    "profissao": "Motoboy",
    "status": "fila",
    "fundador": false,
-   "fila": 218
+   "fila": 41
   },
   {
    "nome": "Julia",
@@ -1583,7 +1877,7 @@
    "profissao": "Lutadora de jiu-jítsu",
    "status": "fila",
    "fundador": false,
-   "fila": 219
+   "fila": 42
   },
   {
    "nome": "Helio",
@@ -1591,7 +1885,7 @@
    "profissao": "Mecanico",
    "status": "fila",
    "fundador": false,
-   "fila": 223
+   "fila": 46
   },
   {
    "nome": "Nycollasgabriel",
@@ -1599,7 +1893,7 @@
    "profissao": "Policial",
    "status": "fila",
    "fundador": false,
-   "fila": 226
+   "fila": 49
   },
   {
    "nome": "Marcos",
@@ -1607,7 +1901,7 @@
    "profissao": "Agente da PRF",
    "status": "fila",
    "fundador": false,
-   "fila": 227
+   "fila": 50
   },
   {
    "nome": "Drax",
@@ -1615,7 +1909,7 @@
    "profissao": "Arquiteto",
    "status": "fila",
    "fundador": false,
-   "fila": 228
+   "fila": 51
   },
   {
    "nome": "Kamyla",
@@ -1623,7 +1917,7 @@
    "profissao": "Psicanalista",
    "status": "fila",
    "fundador": false,
-   "fila": 229
+   "fila": 52
   },
   {
    "nome": "Enzo",
@@ -1631,7 +1925,7 @@
    "profissao": "Dublador",
    "status": "fila",
    "fundador": false,
-   "fila": 230
+   "fila": 53
   },
   {
    "nome": "Ana",
@@ -1639,7 +1933,7 @@
    "profissao": "Atriz",
    "status": "fila",
    "fundador": false,
-   "fila": 231
+   "fila": 54
   },
   {
    "nome": "Leandro",
@@ -1654,7 +1948,7 @@
    "profissao": "Engenheira",
    "status": "fila",
    "fundador": false,
-   "fila": 234
+   "fila": 57
   },
   {
    "nome": "Gustavo",
@@ -1662,7 +1956,7 @@
    "profissao": "Seguros",
    "status": "fila",
    "fundador": false,
-   "fila": 235
+   "fila": 58
   },
   {
    "nome": "Raphael",
@@ -1670,7 +1964,7 @@
    "profissao": "Aluno",
    "status": "fila",
    "fundador": false,
-   "fila": 236
+   "fila": 59
   },
   {
    "nome": "MAria Isabella",
@@ -1678,7 +1972,7 @@
    "profissao": "Policial",
    "status": "fila",
    "fundador": false,
-   "fila": 237
+   "fila": 60
   },
   {
    "nome": "Davi",
@@ -1686,7 +1980,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 238
+   "fila": 61
   },
   {
    "nome": "Gabriel",
@@ -1694,7 +1988,7 @@
    "profissao": "Cartomante",
    "status": "fila",
    "fundador": false,
-   "fila": 239
+   "fila": 62
   },
   {
    "nome": "Alves",
@@ -1702,7 +1996,7 @@
    "profissao": "Advogado criminalista",
    "status": "fila",
    "fundador": false,
-   "fila": 240
+   "fila": 63
   },
   {
    "nome": "Breno",
@@ -1710,7 +2004,7 @@
    "profissao": "Veterinário",
    "status": "fila",
    "fundador": false,
-   "fila": 243
+   "fila": 66
   },
   {
    "nome": "Theo",
@@ -1718,7 +2012,7 @@
    "profissao": "Policial",
    "status": "fila",
    "fundador": false,
-   "fila": 247
+   "fila": 70
   },
   {
    "nome": "Gustavo",
@@ -1726,7 +2020,7 @@
    "profissao": "Videomaker e fotógrafo",
    "status": "fila",
    "fundador": false,
-   "fila": 249
+   "fila": 72
   },
   {
    "nome": "Luan Pedro",
@@ -1734,7 +2028,7 @@
    "profissao": "Mecânico",
    "status": "fila",
    "fundador": false,
-   "fila": 251
+   "fila": 74
   },
   {
    "nome": "Rebeca",
@@ -1749,7 +2043,7 @@
    "profissao": "Empresário",
    "status": "fila",
    "fundador": false,
-   "fila": 252
+   "fila": 75
   },
   {
    "nome": "Jhulya",
@@ -1757,7 +2051,7 @@
    "profissao": "Chefe de cozinha",
    "status": "fila",
    "fundador": false,
-   "fila": 253
+   "fila": 76
   },
   {
    "nome": "Miguel.h.bjj",
@@ -1765,7 +2059,7 @@
    "profissao": "Musico",
    "status": "fila",
    "fundador": false,
-   "fila": 254
+   "fila": 77
   },
   {
    "nome": "Emanuel",
@@ -1773,7 +2067,7 @@
    "profissao": "Professor",
    "status": "fila",
    "fundador": false,
-   "fila": 255
+   "fila": 78
   },
   {
    "nome": "João",
@@ -1781,7 +2075,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 256
+   "fila": 79
   },
   {
    "nome": "Miguel",
@@ -1789,7 +2083,7 @@
    "profissao": "Youtuber",
    "status": "fila",
    "fundador": false,
-   "fila": 257
+   "fila": 80
   },
   {
    "nome": "Maria Sophia",
@@ -1797,7 +2091,7 @@
    "profissao": "Empreendedora",
    "status": "fila",
    "fundador": false,
-   "fila": 259
+   "fila": 82
   },
   {
    "nome": "Reserva Silva",
@@ -1805,7 +2099,7 @@
    "profissao": "Jogador de futebol",
    "status": "fila",
    "fundador": false,
-   "fila": 258
+   "fila": 81
   },
   {
    "nome": "Lorena",
@@ -1813,7 +2107,7 @@
    "profissao": "Diretora",
    "status": "fila",
    "fundador": false,
-   "fila": 250
+   "fila": 73
   },
   {
    "nome": "Drielly",
@@ -1821,7 +2115,7 @@
    "profissao": "Medica",
    "status": "fila",
    "fundador": false,
-   "fila": 246
+   "fila": 69
   },
   {
    "nome": "Blessed",
@@ -1829,7 +2123,7 @@
    "profissao": "Encanador",
    "status": "fila",
    "fundador": false,
-   "fila": 244
+   "fila": 67
   },
   {
    "nome": "Felipinnf",
@@ -1837,7 +2131,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 242
+   "fila": 65
   },
   {
    "nome": "Pink Berry",
@@ -1845,7 +2139,7 @@
    "profissao": "Médica",
    "status": "fila",
    "fundador": false,
-   "fila": 241
+   "fila": 64
   },
   {
    "nome": "Vitiix",
@@ -1853,7 +2147,7 @@
    "profissao": "Jogador de futebol",
    "status": "fila",
    "fundador": false,
-   "fila": 233
+   "fila": 56
   },
   {
    "nome": "Caleb",
@@ -1861,7 +2155,7 @@
    "profissao": "Empresário",
    "status": "fila",
    "fundador": false,
-   "fila": 232
+   "fila": 55
   },
   {
    "nome": "Petraa",
@@ -1869,7 +2163,7 @@
    "profissao": "Veterinária",
    "status": "fila",
    "fundador": false,
-   "fila": 225
+   "fila": 48
   },
   {
    "nome": "Guilherme",
@@ -1877,7 +2171,7 @@
    "profissao": "Jogador de futebol",
    "status": "fila",
    "fundador": false,
-   "fila": 221
+   "fila": 44
   },
   {
    "nome": "Rebeca",
@@ -1885,7 +2179,7 @@
    "profissao": "Estudande",
    "status": "fila",
    "fundador": false,
-   "fila": 220
+   "fila": 43
   },
   {
    "nome": "Diogo",
@@ -1893,7 +2187,7 @@
    "profissao": "Policia do BOPE",
    "status": "fila",
    "fundador": false,
-   "fila": 214
+   "fila": 37
   },
   {
    "nome": "Taci18588",
@@ -1901,7 +2195,7 @@
    "profissao": "Policial militar",
    "status": "fila",
    "fundador": false,
-   "fila": 213
+   "fila": 36
   },
   {
    "nome": "Aa Maria",
@@ -1909,7 +2203,7 @@
    "profissao": "Advogada",
    "status": "fila",
    "fundador": false,
-   "fila": 211
+   "fila": 34
   },
   {
    "nome": "Victor Valentim",
@@ -1917,7 +2211,7 @@
    "profissao": "Jogador de futebol",
    "status": "fila",
    "fundador": false,
-   "fila": 209
+   "fila": 32
   },
   {
    "nome": "Pvd Mari",
@@ -1925,7 +2219,7 @@
    "profissao": "Veterinária",
    "status": "fila",
    "fundador": false,
-   "fila": 200
+   "fila": 23
   },
   {
    "nome": "Mirela",
@@ -1933,7 +2227,7 @@
    "profissao": "Estilista",
    "status": "fila",
    "fundador": false,
-   "fila": 199
+   "fila": 22
   },
   {
    "nome": "Melissa",
@@ -1941,7 +2235,7 @@
    "profissao": "Perita criminal",
    "status": "fila",
    "fundador": false,
-   "fila": 197
+   "fila": 20
   },
   {
    "nome": "Davi",
@@ -1949,7 +2243,7 @@
    "profissao": "Preparador de carros de arrancada",
    "status": "fila",
    "fundador": false,
-   "fila": 196
+   "fila": 19
   },
   {
    "nome": "João Pedro",
@@ -1957,7 +2251,7 @@
    "profissao": "Jornalista",
    "status": "fila",
    "fundador": false,
-   "fila": 195
+   "fila": 18
   },
   {
    "nome": "23 Atentado",
@@ -1965,7 +2259,7 @@
    "profissao": "Lutador",
    "status": "fila",
    "fundador": false,
-   "fila": 194
+   "fila": 17
   },
   {
    "nome": "Enzo",
@@ -1973,7 +2267,7 @@
    "profissao": "Jogador de futebol e Medico",
    "status": "fila",
    "fundador": false,
-   "fila": 190
+   "fila": 13
   },
   {
    "nome": "Alex",
@@ -1981,7 +2275,7 @@
    "profissao": "Marceneiro",
    "status": "fila",
    "fundador": false,
-   "fila": 189
+   "fila": 12
   },
   {
    "nome": "Ingrid Nogueira",
@@ -1989,7 +2283,7 @@
    "profissao": "Professora",
    "status": "fila",
    "fundador": false,
-   "fila": 261
+   "fila": 84
   },
   {
    "nome": "Danilo",
@@ -1997,7 +2291,7 @@
    "profissao": "Advogado",
    "status": "fila",
    "fundador": false,
-   "fila": 260
+   "fila": 83
   },
   {
    "nome": "Isaaczin",
@@ -2005,7 +2299,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 187
+   "fila": 10
   },
   {
    "nome": "Arthur Ribeiro",
@@ -2013,7 +2307,7 @@
    "profissao": "Policial",
    "status": "fila",
    "fundador": false,
-   "fila": 262
+   "fila": 85
   },
   {
    "nome": "Isaac",
@@ -2021,7 +2315,7 @@
    "profissao": "Jogador de futebol",
    "status": "fila",
    "fundador": false,
-   "fila": 184
+   "fila": 7
   },
   {
    "nome": "Emerson",
@@ -2029,7 +2323,7 @@
    "profissao": "Pedreiro",
    "status": "fila",
    "fundador": false,
-   "fila": 183
+   "fila": 6
   },
   {
    "nome": "Gustavo",
@@ -2037,7 +2331,7 @@
    "profissao": "Jogador de futebol",
    "status": "fila",
    "fundador": false,
-   "fila": 179
+   "fila": 2
   },
   {
    "nome": "Busk FK",
@@ -2045,151 +2339,187 @@
    "profissao": "Motorista de ônibus",
    "status": "fila",
    "fundador": false,
-   "fila": 180
+   "fila": 3
   },
   {
    "nome": "Maria das Dores",
    "ig": "bandeira.mariadasdores",
    "profissao": "cabelereira",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 176
+   "_ordem": 252,
+   "bloco": "C",
+   "apto": 2004
   },
   {
    "nome": "Lavinia",
    "ig": "_lavinia.mirella",
    "profissao": "Profissional de saúde",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 172
+   "_ordem": 253,
+   "bloco": "C",
+   "apto": 1906
   },
   {
    "nome": "Erick",
    "ig": "erick_juniorslk",
    "profissao": "Jogador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 169
+   "_ordem": 254,
+   "bloco": "C",
+   "apto": 1903
   },
   {
    "nome": "Brenda",
    "ig": "brenda.201510",
    "profissao": "Advogada",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 165
+   "_ordem": 255,
+   "bloco": "C",
+   "apto": 1805
   },
   {
    "nome": "Sthefany",
    "ig": "fernanda_123413",
    "profissao": "Faxineira",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 162
+   "_ordem": 256,
+   "bloco": "C",
+   "apto": 1802
   },
   {
    "nome": "Davi 777",
    "ig": "davi_luiz7778",
    "profissao": "Militar do exército",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 161
+   "_ordem": 257,
+   "bloco": "C",
+   "apto": 1801
   },
   {
    "nome": "Davi",
    "ig": "davi.lucas2715",
    "profissao": "Polícia militar",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 158
+   "_ordem": 258,
+   "bloco": "C",
+   "apto": 1704
   },
   {
    "nome": "Marcos Dias",
    "ig": "dias_marcos48",
    "profissao": "Professor",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 154
+   "_ordem": 259,
+   "bloco": "C",
+   "apto": 1606
   },
   {
    "nome": "Rafael Elias",
    "ig": "rafaelias0120",
    "profissao": "Sushiman",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 153
+   "_ordem": 260,
+   "bloco": "C",
+   "apto": 1605
   },
   {
    "nome": "Henzo Lopes",
    "ig": "he_gomesgabriell",
    "profissao": "Professor de taekwondo",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 150
+   "_ordem": 261,
+   "bloco": "C",
+   "apto": 1602
   },
   {
    "nome": "Pedro",
    "ig": "pedro_demichei",
    "profissao": "Jogador de futebol",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 147
+   "_ordem": 262,
+   "bloco": "C",
+   "apto": 1505
   },
   {
    "nome": "Caleb",
    "ig": "caleb_sb171",
    "profissao": "Soldado do exército",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 143
+   "_ordem": 263,
+   "bloco": "C",
+   "apto": 1501
   },
   {
    "nome": "Paulo Henrique",
    "ig": "paulo_22317",
    "profissao": "Professor",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 140
+   "_ordem": 264,
+   "bloco": "C",
+   "apto": 1404
   },
   {
    "nome": "Wagner Leite",
    "ig": "wagner_leite_jr",
    "profissao": "Policial",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 137
+   "_ordem": 265,
+   "bloco": "C",
+   "apto": 1401
   },
   {
    "nome": "Sarah",
    "ig": "sarah.borges.nunes",
    "profissao": "Professora de educação Fisica",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 132
+   "_ordem": 266,
+   "bloco": "C",
+   "apto": 1302
   },
   {
    "nome": "João",
    "ig": "eujoao11__",
    "profissao": "Jogador",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 130
+   "_ordem": 267,
+   "bloco": "C",
+   "apto": 1206
   },
   {
    "nome": "Davi Luiz",
    "ig": "davi09luiz",
    "profissao": "Cientista da NASA",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 126
+   "_ordem": 268,
+   "bloco": "C",
+   "apto": 1202
   },
   {
    "nome": "Sarinha Kerolyzinha",
    "ig": "sarinhakerolyzinha",
    "profissao": "Dentista",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 125
+   "_ordem": 269,
+   "bloco": "C",
+   "apto": 1201
   },
   {
    "nome": "Luís",
@@ -2197,7 +2527,7 @@
    "profissao": "Borracheiro",
    "status": "fila",
    "fundador": false,
-   "fila": 265
+   "fila": 88
   },
   {
    "nome": "Guilherme",
@@ -2205,7 +2535,7 @@
    "profissao": "Perito criminal",
    "status": "fila",
    "fundador": false,
-   "fila": 269
+   "fila": 92
   },
   {
    "nome": "Irah",
@@ -2213,7 +2543,7 @@
    "profissao": "Médica",
    "status": "fila",
    "fundador": false,
-   "fila": 270
+   "fila": 93
   },
   {
    "nome": "Brandaliseyuri",
@@ -2221,7 +2551,7 @@
    "profissao": "Jogador de futebol",
    "status": "fila",
    "fundador": false,
-   "fila": 271
+   "fila": 94
   },
   {
    "nome": "Maria",
@@ -2229,7 +2559,7 @@
    "profissao": "Professora",
    "status": "fila",
    "fundador": false,
-   "fila": 264
+   "fila": 87
   },
   {
    "nome": "Julio",
@@ -2237,7 +2567,7 @@
    "profissao": "Caminhoneiro",
    "status": "fila",
    "fundador": false,
-   "fila": 266
+   "fila": 89
   },
   {
    "nome": "Valentina",
@@ -2245,7 +2575,7 @@
    "profissao": "Estudante",
    "status": "fila",
    "fundador": false,
-   "fila": 268
+   "fila": 91
   },
   {
    "nome": "Eduardo",
@@ -2253,7 +2583,7 @@
    "profissao": "Médico",
    "status": "fila",
    "fundador": false,
-   "fila": 267
+   "fila": 90
   },
   {
    "nome": "Aylla",
@@ -2261,7 +2591,7 @@
    "profissao": "Atriz",
    "status": "fila",
    "fundador": false,
-   "fila": 272
+   "fila": 95
   },
   {
    "nome": "JR Olivera",
@@ -2269,7 +2599,7 @@
    "profissao": "Engenheiro",
    "status": "fila",
    "fundador": false,
-   "fila": 273
+   "fila": 96
   },
   {
    "nome": "Diogo",
@@ -2277,7 +2607,7 @@
    "profissao": "bombeiro",
    "status": "fila",
    "fundador": false,
-   "fila": 274
+   "fila": 97
   },
   {
    "nome": "Gabriel",
@@ -2285,7 +2615,7 @@
    "profissao": "Jogador de futebol",
    "status": "fila",
    "fundador": false,
-   "fila": 275
+   "fila": 98
   },
   {
    "nome": "Ian",
@@ -2293,7 +2623,7 @@
    "profissao": "Artista musical",
    "status": "fila",
    "fundador": false,
-   "fila": 278
+   "fila": 101
   },
   {
    "nome": "Vinicius",
@@ -2301,7 +2631,7 @@
    "profissao": "Desenvolvedor de Sistemas",
    "status": "fila",
    "fundador": false,
-   "fila": 276
+   "fila": 99
   },
   {
    "nome": "Paulo",
@@ -2309,7 +2639,7 @@
    "profissao": "Operador de máquinas",
    "status": "fila",
    "fundador": false,
-   "fila": 277
+   "fila": 100
   },
   {
    "nome": "Kzin",
@@ -2317,31 +2647,37 @@
    "profissao": "Segurança",
    "status": "fila",
    "fundador": false,
-   "fila": 279
+   "fila": 102
   },
   {
    "nome": "Caua",
    "ig": "caua.fxp.7",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 46
+   "_ordem": 286,
+   "bloco": "B",
+   "apto": 1203
   },
   {
    "nome": "Luan",
    "ig": "pvd_luanzinho3",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 68
+   "_ordem": 287,
+   "bloco": "C",
+   "apto": 203
   },
   {
    "nome": "Duhbn",
    "ig": "duhbn.00",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 79
+   "_ordem": 288,
+   "bloco": "C",
+   "apto": 402
   },
   {
    "nome": "Maria Flor",
@@ -2349,71 +2685,87 @@
    "profissao": "Produtora  cultural",
    "status": "fila",
    "fundador": false,
-   "fila": 181
+   "fila": 4
   },
   {
    "nome": "Isaias Santana",
    "ig": "isaiassantana72",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 177
+   "_ordem": 290,
+   "bloco": "C",
+   "apto": 2005
   },
   {
    "nome": "Pedro",
    "ig": "pedro_2026_jp",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 173
+   "_ordem": 291,
+   "bloco": "C",
+   "apto": 2001
   },
   {
    "nome": "fake Kokinho",
    "ig": "fake_kokinho",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 167
+   "_ordem": 292,
+   "bloco": "C",
+   "apto": 1901
   },
   {
    "nome": "Enzo Gabriel",
    "ig": "enzo_gabriel_4598",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 94
+   "_ordem": 293,
+   "bloco": "C",
+   "apto": 605
   },
   {
    "nome": "Daniel",
    "ig": "dan_oliveira10",
    "profissao": "Trabalha na Cagece",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 138
+   "_ordem": 294,
+   "bloco": "C",
+   "apto": 1402
   },
   {
    "nome": "Jonathan",
    "ig": "jhon_santos68",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 144
+   "_ordem": 295,
+   "bloco": "C",
+   "apto": 1502
   },
   {
    "nome": "C Heitor",
    "ig": "c.heitor05",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 149
+   "_ordem": 296,
+   "bloco": "C",
+   "apto": 1601
   },
   {
    "nome": "cf cosiello",
    "ig": "cf_cosiello",
    "profissao": "Desempregado",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 163
+   "_ordem": 297,
+   "bloco": "C",
+   "apto": 1803
   },
   {
    "nome": "Iam f pedro",
@@ -2421,7 +2773,7 @@
    "profissao": "desempregado",
    "status": "fila",
    "fundador": false,
-   "fila": 263
+   "fila": 86
   },
   {
    "nome": "Maria 378321",
@@ -2429,7 +2781,7 @@
    "profissao": "Estudante",
    "status": "fila",
    "fundador": false,
-   "fila": 248
+   "fila": 71
   },
   {
    "nome": "Silva Meno",
@@ -2437,7 +2789,7 @@
    "profissao": "Estudante",
    "status": "fila",
    "fundador": false,
-   "fila": 224
+   "fila": 47
   },
   {
    "nome": "Davi",
@@ -2445,7 +2797,7 @@
    "profissao": "Estudante",
    "status": "fila",
    "fundador": false,
-   "fila": 212
+   "fila": 35
   },
   {
    "nome": "Pedro",
@@ -2453,7 +2805,7 @@
    "profissao": "Desempregado",
    "status": "fila",
    "fundador": false,
-   "fila": 193
+   "fila": 16
   },
   {
    "nome": "Juliana",
@@ -2461,7 +2813,7 @@
    "profissao": "Estudante",
    "status": "fila",
    "fundador": false,
-   "fila": 188
+   "fila": 11
   },
   {
    "nome": "Kiki Milgrau",
@@ -2469,15 +2821,17 @@
    "profissao": "Autônomo",
    "status": "fila",
    "fundador": false,
-   "fila": 206
+   "fila": 29
   },
   {
    "nome": "Sofia Pedroso",
    "ig": "sofia_pedroso_monteiro",
    "profissao": "Estudante",
-   "status": "fila",
+   "status": "morador",
    "fundador": false,
-   "fila": 129
+   "_ordem": 305,
+   "bloco": "C",
+   "apto": 1205
   },
   {
    "nome": "David Michel",
@@ -2485,7 +2839,7 @@
    "profissao": "Estudante",
    "status": "fila",
    "fundador": false,
-   "fila": 245
+   "fila": 68
   },
   {
    "nome": "Ar 57 777",
@@ -2493,7 +2847,7 @@
    "profissao": "Autônomo",
    "status": "fila",
    "fundador": false,
-   "fila": 222
+   "fila": 45
   },
   {
    "nome": "Tps jones",
@@ -2501,7 +2855,7 @@
    "profissao": "Agrônomo",
    "status": "fila",
    "fundador": false,
-   "fila": 280
+   "fila": 103
   },
   {
    "nome": "Paulista",
@@ -2509,7 +2863,7 @@
    "profissao": "quase faz tudo de serviços gerais",
    "status": "fila",
    "fundador": false,
-   "fila": 284
+   "fila": 107
   },
   {
    "nome": "Luiz Miguel",
@@ -2517,7 +2871,7 @@
    "profissao": "Mecânico do bairro",
    "status": "fila",
    "fundador": false,
-   "fila": 285
+   "fila": 108
   },
   {
    "nome": "João",
@@ -2525,7 +2879,7 @@
    "profissao": "Kléber",
    "status": "fila",
    "fundador": false,
-   "fila": 286
+   "fila": 109
   },
   {
    "nome": "Mikael",
@@ -2533,7 +2887,7 @@
    "profissao": "policial",
    "status": "fila",
    "fundador": false,
-   "fila": 287
+   "fila": 110
   },
   {
    "nome": "Pablo",
@@ -2541,7 +2895,7 @@
    "profissao": "Médico",
    "status": "fila",
    "fundador": false,
-   "fila": 292
+   "fila": 115
   },
   {
    "nome": "Gustavo",
@@ -2549,7 +2903,7 @@
    "profissao": "dono do mercado",
    "status": "fila",
    "fundador": false,
-   "fila": 293
+   "fila": 116
   },
   {
    "nome": "meu",
@@ -2557,7 +2911,7 @@
    "profissao": "APE",
    "status": "fila",
    "fundador": false,
-   "fila": 294
+   "fila": 117
   },
   {
    "nome": "Nicollas",
@@ -2565,7 +2919,7 @@
    "profissao": "ex atirador de elite do exército",
    "status": "fila",
    "fundador": false,
-   "fila": 297
+   "fila": 120
   },
   {
    "nome": "Guillerme Jean",
@@ -2573,7 +2927,7 @@
    "profissao": "Vizinho bêbado",
    "status": "fila",
    "fundador": false,
-   "fila": 296
+   "fila": 119
   },
   {
    "nome": "Darlan",
@@ -2581,7 +2935,7 @@
    "profissao": "Desempregado",
    "status": "fila",
    "fundador": false,
-   "fila": 295
+   "fila": 118
   },
   {
    "nome": "E0 Dias",
@@ -2589,7 +2943,7 @@
    "profissao": "Cabeleireiro",
    "status": "fila",
    "fundador": false,
-   "fila": 291
+   "fila": 114
   },
   {
    "nome": "Joselz",
@@ -2597,7 +2951,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 289
+   "fila": 112
   },
   {
    "nome": "Luis felipe",
@@ -2605,7 +2959,7 @@
    "profissao": "Gamer",
    "status": "fila",
    "fundador": false,
-   "fila": 288
+   "fila": 111
   },
   {
    "nome": "Gabriel Carvalho",
@@ -2613,7 +2967,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 283
+   "fila": 106
   },
   {
    "nome": "Joca Escosteguy",
@@ -2621,7 +2975,7 @@
    "profissao": "Policial",
    "status": "fila",
    "fundador": false,
-   "fila": 282
+   "fila": 105
   },
   {
    "nome": "Du 26k",
@@ -2629,7 +2983,7 @@
    "profissao": "Desempregado",
    "status": "fila",
    "fundador": false,
-   "fila": 290
+   "fila": 113
   },
   {
    "nome": "Hitalo",
@@ -2637,7 +2991,7 @@
    "profissao": "Piloto de avião",
    "status": "fila",
    "fundador": false,
-   "fila": 298
+   "fila": 121
   },
   {
    "nome": "Gabriel",
@@ -2645,7 +2999,7 @@
    "profissao": "General do exército",
    "status": "fila",
    "fundador": false,
-   "fila": 301
+   "fila": 124
   },
   {
    "nome": "Miguel",
@@ -2653,7 +3007,7 @@
    "profissao": "padeiro",
    "status": "fila",
    "fundador": false,
-   "fila": 303
+   "fila": 126
   },
   {
    "nome": "JS",
@@ -2661,7 +3015,7 @@
    "profissao": "mecânico",
    "status": "fila",
    "fundador": false,
-   "fila": 304
+   "fila": 127
   },
   {
    "nome": "rnry54",
@@ -2669,7 +3023,7 @@
    "profissao": "Empresário",
    "status": "fila",
    "fundador": false,
-   "fila": 302
+   "fila": 125
   },
   {
    "nome": "Alessandro",
@@ -2677,7 +3031,7 @@
    "profissao": "Porteiro",
    "status": "fila",
    "fundador": false,
-   "fila": 300
+   "fila": 123
   },
   {
    "nome": "Marcos",
@@ -2685,7 +3039,15 @@
    "profissao": "Cozinheiro",
    "status": "fila",
    "fundador": false,
-   "fila": 281
+   "fila": 104
+  },
+  {
+   "nome": "Maicon",
+   "ig": "ferreiraofc_062",
+   "profissao": "boiadeiro",
+   "status": "fila",
+   "fundador": false,
+   "fila": 128
   }
  ],
  "apoiadores": [],
