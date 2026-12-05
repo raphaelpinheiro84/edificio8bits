@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-04 07:58",
+ "gerado_em": "2026-12-05 12:10",
  "totais": {
-  "inscritos": 325,
+  "inscritos": 330,
   "moradores": 21,
-  "fila": 304,
-  "filaComPosicao": 299,
+  "fila": 309,
+  "filaComPosicao": 304,
   "filaSemPosicao": 5,
   "fundadores": 21,
   "apoiadores": 0
@@ -1280,7 +1280,7 @@
    "profissao": "Sanfoneiro",
    "status": "fila",
    "fundador": false,
-   "fila": 298
+   "fila": 299
   },
   {
    "nome": "Anthony",
@@ -2509,7 +2509,7 @@
    "profissao": "quase faz tudo de serviços gerais",
    "status": "fila",
    "fundador": false,
-   "fila": 283
+   "fila": 284
   },
   {
    "nome": "Luiz Miguel",
@@ -2517,7 +2517,7 @@
    "profissao": "Mecânico do bairro",
    "status": "fila",
    "fundador": false,
-   "fila": 284
+   "fila": 285
   },
   {
    "nome": "João",
@@ -2525,7 +2525,7 @@
    "profissao": "Kléber",
    "status": "fila",
    "fundador": false,
-   "fila": 285
+   "fila": 286
   },
   {
    "nome": "Mikael",
@@ -2533,7 +2533,7 @@
    "profissao": "policial",
    "status": "fila",
    "fundador": false,
-   "fila": 286
+   "fila": 287
   },
   {
    "nome": "Pablo",
@@ -2541,7 +2541,7 @@
    "profissao": "Médico",
    "status": "fila",
    "fundador": false,
-   "fila": 291
+   "fila": 292
   },
   {
    "nome": "Gustavo",
@@ -2549,7 +2549,7 @@
    "profissao": "dono do mercado",
    "status": "fila",
    "fundador": false,
-   "fila": 292
+   "fila": 293
   },
   {
    "nome": "meu",
@@ -2557,7 +2557,7 @@
    "profissao": "APE",
    "status": "fila",
    "fundador": false,
-   "fila": 293
+   "fila": 294
   },
   {
    "nome": "Nicollas",
@@ -2565,7 +2565,7 @@
    "profissao": "ex atirador de elite do exército",
    "status": "fila",
    "fundador": false,
-   "fila": 296
+   "fila": 297
   },
   {
    "nome": "Guillerme Jean",
@@ -2573,7 +2573,7 @@
    "profissao": "Vizinho bêbado",
    "status": "fila",
    "fundador": false,
-   "fila": 295
+   "fila": 296
   },
   {
    "nome": "Darlan",
@@ -2581,7 +2581,7 @@
    "profissao": "Desempregado",
    "status": "fila",
    "fundador": false,
-   "fila": 294
+   "fila": 295
   },
   {
    "nome": "E0 Dias",
@@ -2589,7 +2589,7 @@
    "profissao": "Cabeleireiro",
    "status": "fila",
    "fundador": false,
-   "fila": 290
+   "fila": 291
   },
   {
    "nome": "Joselz",
@@ -2597,7 +2597,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 288
+   "fila": 289
   },
   {
    "nome": "Luis felipe",
@@ -2605,7 +2605,7 @@
    "profissao": "Gamer",
    "status": "fila",
    "fundador": false,
-   "fila": 287
+   "fila": 288
   },
   {
    "nome": "Gabriel Carvalho",
@@ -2613,7 +2613,7 @@
    "profissao": "Jogador",
    "status": "fila",
    "fundador": false,
-   "fila": 282
+   "fila": 283
   },
   {
    "nome": "Joca Escosteguy",
@@ -2621,7 +2621,7 @@
    "profissao": "Policial",
    "status": "fila",
    "fundador": false,
-   "fila": 281
+   "fila": 282
   },
   {
    "nome": "Du 26k",
@@ -2629,7 +2629,7 @@
    "profissao": "Desempregado",
    "status": "fila",
    "fundador": false,
-   "fila": 289
+   "fila": 290
   },
   {
    "nome": "Hitalo",
@@ -2637,7 +2637,7 @@
    "profissao": "Piloto de avião",
    "status": "fila",
    "fundador": false,
-   "fila": 297
+   "fila": 298
   },
   {
    "nome": "Gabriel",
@@ -2645,7 +2645,47 @@
    "profissao": "General do exército",
    "status": "fila",
    "fundador": false,
-   "fila": 299
+   "fila": 301
+  },
+  {
+   "nome": "Miguel",
+   "ig": "miguel.g.oliveira18",
+   "profissao": "padeiro",
+   "status": "fila",
+   "fundador": false,
+   "fila": 303
+  },
+  {
+   "nome": "JS",
+   "ig": "joaooo._.soares",
+   "profissao": "mecânico",
+   "status": "fila",
+   "fundador": false,
+   "fila": 304
+  },
+  {
+   "nome": "rnry54",
+   "ig": "rn.ry54",
+   "profissao": "Empresário",
+   "status": "fila",
+   "fundador": false,
+   "fila": 302
+  },
+  {
+   "nome": "Alessandro",
+   "ig": "lolp010101010",
+   "profissao": "Porteiro",
+   "status": "fila",
+   "fundador": false,
+   "fila": 300
+  },
+  {
+   "nome": "Marcos",
+   "ig": "sra.hound",
+   "profissao": "Cozinheiro",
+   "status": "fila",
+   "fundador": false,
+   "fila": 281
   }
  ],
  "apoiadores": [],
@@ -2659,7 +2699,8 @@
   "A-101": "o Síndico Interino",
   "A-302": "a Vizinha do 302",
   "A-604": null,
-  "B-704": null
+  "B-704": null,
+  "C-1001": null
  },
  "marcos": [
   [
@@ -2781,6 +2822,15 @@
    "resumo": "No primeiro dia do Kzin como síndico, a marmita dos operários do Bloco C sumiu: o Dr. Valdemar cancelou o pedido com o carimbo velho de síndico. O Kzin, que é segurança, viu que o carimbo estava vencido e chamou o acampamento. O Jones, agrônomo, trouxe a colheita da horta, a Emy cozinhou e a betoneira voltou a girar. Às 3h, o equipamento do Davi apitou, o Eduardo (TI) leu o sinal, e tem Wi-Fi ligado no 604. O Guilherme se ofereceu pra subir e averiguar.",
    "abertura": 320,
    "link": "https://www.instagram.com/reel/DghilZctWsg/"
+  },
+  {
+   "n": 13,
+   "titulo": "Bloco C inaugurado",
+   "data": "05/12/2026",
+   "publicado": true,
+   "resumo": "O Kzin, síndico, cortou a faixa do Bloco C, mas o elevador travou no 1º dia. O Eduardo destravou o sistema, o Matheus subiu os sofás de guindaste, o Rauan encarou 14 andares de escada e o João levou a bola pro 5º. Seu Juvenal estreou no C-1001 com a furadeira às 7h. No acampamento, a Narrylla virou a 1ª da fila. Às 3h, alguém pediu pizza no 604; o Guilherme só achou a caixa.",
+   "abertura": 325,
+   "link": ""
   }
  ],
  "capitulos": [
@@ -2884,6 +2934,12 @@
    "titulo": "O Morador do 604",
    "local": "Apto 604",
    "texto": "Nunca recebeu uma carta. A caixa está sempre cheia.",
+   "ativo": true
+  },
+  {
+   "titulo": "Seu Juvenal",
+   "local": "Apto 1001",
+   "texto": "Morador do Bloco C, estreou no Ep 13. Reforma há anos, furadeira às 7h. Capacete amarelo e furadeira. Só fictício",
    "ativo": true
   },
   {
