@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05 18:34",
+ "gerado_em": "2026-12-06 18:31",
  "totais": {
   "inscritos": 331,
   "moradores": 198,
@@ -3193,6 +3193,15 @@
    "resumo": "O Kzin, síndico, cortou a faixa do Bloco C, mas o elevador travou no 1º dia. O Eduardo destravou o sistema, o Matheus subiu os sofás de guindaste, o Rauan encarou 14 andares de escada e o João levou a bola pro 5º. Seu Juvenal estreou no C-1001 com a furadeira às 7h. No acampamento, a Narrylla virou a 1ª da fila. Às 3h, alguém pediu pizza no 604; o Guilherme só achou a caixa.",
    "abertura": 325,
    "link": ""
+  },
+  {
+   "n": 14,
+   "titulo": "Obra do Bloco D",
+   "data": "06/12/2026",
+   "publicado": true,
+   "resumo": "A obra do Bloco D precisava de espaço para 70 vagas. A Narrylla, perita criminal e primeira da fila, achou a estaca original vinte metros atrás do muro. O Victor conferiu a planta e o Maicon abriu caminho no acampamento: tocou 128 barracas pro lado num assobio. O muro recuou e a fundação começou.",
+   "abertura": 331,
+   "link": "https://www.instagram.com/reel/Dgm-vTGNa0E/"
   }
  ],
  "capitulos": [
@@ -3259,6 +3268,19 @@
    ],
    "data": "26/11/2026",
    "abertura": 276
+  },
+  {
+   "n": 6,
+   "titulo": "O muro no lugar errado",
+   "ep": 14,
+   "aberto": true,
+   "texto": [
+    "A obra do Bloco D chegou com promessa de setenta vagas. Olhei pra trás do Bloco C e só vi o muro. Já estava pensando onde iam enfiar nove andares quando a Narrylla, perita criminal e primeira da fila, resolveu examinar o terreno.",
+    "Isso não sai da portaria: a estaca original estava vinte metros pra trás. O muro estava no lugar errado desde o primeiro dia. O Victor conferiu a planta e liberou a obra.",
+    "O Maicon chegou agora, mas já mostrou serviço. É boiadeiro e tocou cento e vinte e oito barracas pro lado num assobio. O muro recuou, a fundação do D já está no chão e o Seu Juvenal já quer saber quando pode começar a reforma."
+   ],
+   "data": "06/12/2026",
+   "abertura": 331
   }
  ],
  "misterios": [
