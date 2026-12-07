@@ -1,10 +1,10 @@
 {
- "gerado_em": "2026-12-06 18:31",
+ "gerado_em": "2026-12-07 07:45",
  "totais": {
-  "inscritos": 331,
+  "inscritos": 332,
   "moradores": 198,
-  "fila": 133,
-  "filaComPosicao": 128,
+  "fila": 134,
+  "filaComPosicao": 129,
   "filaSemPosicao": 5,
   "fundadores": 21,
   "apoiadores": 0
@@ -3048,6 +3048,14 @@
    "status": "fila",
    "fundador": false,
    "fila": 128
+  },
+  {
+   "nome": "Messias",
+   "ig": "messiaszn08_",
+   "profissao": "eletricista",
+   "status": "fila",
+   "fundador": false,
+   "fila": 129
   }
  ],
  "apoiadores": [],
@@ -3202,6 +3210,15 @@
    "resumo": "A obra do Bloco D precisava de espaço para 70 vagas. A Narrylla, perita criminal e primeira da fila, achou a estaca original vinte metros atrás do muro. O Victor conferiu a planta e o Maicon abriu caminho no acampamento: tocou 128 barracas pro lado num assobio. O muro recuou e a fundação começou.",
    "abertura": 331,
    "link": "https://www.instagram.com/reel/Dgm-vTGNa0E/"
+  },
+  {
+   "n": 15,
+   "titulo": "A piscina começou",
+   "data": "07/12/2026",
+   "publicado": true,
+   "resumo": "A piscina começou a sair do papel enquanto a obra do Bloco D continua. Seu Juvenal apareceu de boia, pronto para mergulhar antes de a piscina ficar pronta. O porteiro convidou quem quiser a apoiar voluntariamente a produção pelo LivePix e perguntou qual seria a primeira regra da piscina.",
+   "abertura": 332,
+   "link": "https://www.instagram.com/reel/DgpPnPlNzRx/"
   }
  ],
  "capitulos": [
@@ -3281,6 +3298,19 @@
    ],
    "data": "06/12/2026",
    "abertura": 331
+  },
+  {
+   "n": 7,
+   "titulo": "A piscina começou",
+   "ep": 15,
+   "aberto": true,
+   "texto": [
+    "O condomínio acordou com um buraco novo no terreno. Dessa vez é a piscina! Os operários chegaram cedo para preparar o chão enquanto a obra do Bloco D continua lá atrás.",
+    "Seu Juvenal apareceu de boia debaixo do braço, pronto para o primeiro mergulho. Disse que só faltava água. Eu tive que lembrar que ainda faltavam os azulejos e a piscina inteira.",
+    "Quem quiser pode ajudar voluntariamente a produção pelo LivePix. E já fica a pergunta no livro: qual será a primeira regra da piscina?"
+   ],
+   "data": "07/12/2026",
+   "abertura": 332
   }
  ],
  "misterios": [
