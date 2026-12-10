@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07 07:45",
+ "gerado_em": "2026-12-10 20:05",
  "totais": {
   "inscritos": 332,
   "moradores": 198,
@@ -3219,6 +3219,15 @@
    "resumo": "A piscina começou a sair do papel enquanto a obra do Bloco D continua. Seu Juvenal apareceu de boia, pronto para mergulhar antes de a piscina ficar pronta. O porteiro convidou quem quiser a apoiar voluntariamente a produção pelo LivePix e perguntou qual seria a primeira regra da piscina.",
    "abertura": 332,
    "link": "https://www.instagram.com/reel/DgpPnPlNzRx/"
+  },
+  {
+   "n": 16,
+   "titulo": "Bloco D pela metade",
+   "data": "10/12/2026",
+   "publicado": true,
+   "resumo": "O Bloco D chegou à metade da obra. Alex, marceneiro e 12º da fila, trouxe desenhos dos móveis, e Davi, cientista da NASA, apareceu para medir a altura do prédio. Seu Juvenal já quis reservar uma furadeira para a inauguração.",
+   "abertura": 332,
+   "link": "https://www.instagram.com/reel/DgySVEytCh1/"
   }
  ],
  "capitulos": [
@@ -3310,6 +3319,19 @@
     "Quem quiser pode ajudar voluntariamente a produção pelo LivePix. E já fica a pergunta no livro: qual será a primeira regra da piscina?"
    ],
    "data": "07/12/2026",
+   "abertura": 332
+  },
+  {
+   "n": 8,
+   "titulo": "O Bloco D pela metade",
+   "ep": 16,
+   "aberto": true,
+   "texto": [
+    "A obra lá atrás chegou à metade e a fila inteira ficou de olho. O Bloco D segue crescendo, mas ainda tem trabalho antes da inauguração.",
+    "O Alex, marceneiro e número doze da fila, trouxe desenhos dos móveis que quer fazer para os apartamentos. O Davi apareceu com seu equipamento para medir a altura da obra.",
+    "E não fui eu que te contei: o Seu Juvenal já perguntou se pode reservar uma furadeira para a inauguração."
+   ],
+   "data": "10/12/2026",
    "abertura": 332
   }
  ],
